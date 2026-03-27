@@ -1,0 +1,16 @@
+#footer-container {
+    display: flex;
+    align-items: center;
+    height: 200px;
+    background-color: azure;
+}
+
+#contact-module {
+    width: 600px;
+    height: 100%;
+}
+
+#footer-links-module {
+    width: 100%;
+    height: 100%;
+}

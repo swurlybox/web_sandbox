@@ -1,0 +1,17 @@
+#main-content {
+    display: flex;
+    flex-direction: column;
+    height: 1000px;
+}
+
+#login-form {
+    margin: auto;
+    width: 300px;
+    height: 400px;
+}
+
+#registration-form {
+    margin: auto;
+    width: 300px;
+    height: 400px;
+}

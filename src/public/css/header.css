@@ -1,0 +1,94 @@
+#header_container {
+    display: flex;
+    align-items: center;
+    height: 50px;
+    background-color: azure;
+}
+
+/* apply to all header items */
+#header_container > *{
+    margin-right: 2px;
+}
+
+#hamburger-menu {
+    display: flex;
+    align-items: center;
+}
+
+#hamburger-menu > img{
+    height: 50px;
+    width: 50px;
+    border-radius: 10%;
+    background-color: aliceblue;
+}
+
+#brand-icon {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    width: 50px;
+}
+
+#brand-icon > a {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    border-style: none;
+}
+
+#brand-icon > a > img {
+    margin: 0;
+    padding: 0;
+    height: 50px;
+    width: 50px;
+    box-sizing: border-box;
+    border-radius: 50%;
+    background-color: aliceblue;
+}
+
+#search-bar {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    width: 300px;
+    height: 30px;
+    border-radius: 10px;
+}
+
+#search-bar > img {
+    height: 22px;
+    width: 22px;
+    border-style: none;
+    border-radius: 50%;
+    background-color: aliceblue;
+}
+
+#search-bar > span {
+    height: 80%;
+    border-color: gray;
+}
+
+#search-bar > input {
+    width: 100%;
+    border-style: none;
+    border-radius: 10px;
+    padding-left: 5px;
+}
+
+#account {
+    display: flex;
+    align-items: center;
+}
+
+#account > * {
+    margin-left: 2px;
+    margin-right: 2px;
+}
+
+#account > img {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background-color: aliceblue;
+}

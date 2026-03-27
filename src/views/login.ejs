@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/dev_styles.css">
+    <link rel="stylesheet" href="css/login_page.css">
+    <script src="js/login_register_form.mjs" defer></script>
+</head>
+<body>
+    <%- include("./partials/header.ejs") %> 
+
+    <div id="main-content">
+        Login/Registration form 
+        <div>
+            NOTE: An account is not necessary to explore the contents of this website!
+            It is used to save user preferences as well as autofill your identity on the forum
+            section.
+        </div>
+        <div id="registration-form" style="display: none;">
+            <h3>Registration Form</h3>
+            <form action="/user/register" method="post">
+                <input type="submit" value="Submit">
+            </form>
+            <input id="login-link" type="button" value="Have an account? Login here.">
+        </div>
+        <div id="login-form">
+            <h3>Login Form</h3>
+            <form action="/user/login" method="post">
+                <input type="submit" value="Submit">
+            </form>
+            <input id="register-link" type="button" value="Don't have an account? Register here.">
+        </div>
+    </div>
+
+    <%- include("./partials/footer.ejs") %> 
+</body>
+</html>
